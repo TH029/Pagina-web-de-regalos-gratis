@@ -1,0 +1,6 @@
+{
+  "name": "Ilianis Thais — Espacio Personal y Biblioteca de Regalos",
+  "description": "Espacio personal cute en tonos rosa y azul pastel de Ilianis Thais, con biblioteca gratuita de regalos descargables para personalizar y regalar a tu pareja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

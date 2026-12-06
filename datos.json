@@ -1,0 +1,29 @@
+[
+  {
+    "id": "carta-digital",
+    "nombre": "Carta digital",
+    "emoji": "💌",
+    "descripcion": "Una carta web sencilla con animación de sobre para escribir tu propio mensaje.",
+    "tipo": "virtual",
+    "archivo": "regalos/carta-digital.zip",
+    "formato": "ZIP · 2 MB"
+  },
+  {
+    "id": "playlist-personalizada",
+    "nombre": "Playlist personalizada",
+    "emoji": "🎵",
+    "descripcion": "Una página estilo reproductor para guardar canciones con recuerdos y notas.",
+    "tipo": "codigo",
+    "archivo": "regalos/playlist-personalizada.html",
+    "formato": "HTML · 4 KB"
+  },
+  {
+    "id": "cuaderno-imprimible",
+    "nombre": "Cuaderno imprimible",
+    "emoji": "📓",
+    "descripcion": "Plantilla en PDF lista para imprimir en casa, doblar y rellenar a mano.",
+    "tipo": "imprimible",
+    "archivo": "regalos/cuaderno-imprimible.pdf",
+    "formato": "PDF · 4.5 MB"
+  }
+]

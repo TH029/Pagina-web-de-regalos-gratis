@@ -1,0 +1,5 @@
+Carpeta /regalos/ — Archivos descargables
+=======================================
+
+Coloca aquí los archivos (.zip, .pdf, .html, etc.) que quieras compartir en la biblioteca.
+Luego abre admin.html en tu navegador para generar el bloque actualizado de datos.json.

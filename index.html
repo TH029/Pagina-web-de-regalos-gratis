@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ilianis Thais — hecho a mano</title>
+    <meta
+      name="description"
+      content="Cuaderno personal de Ilianis Thais y regalos hechos a mano y con código para personalizar gratis."
+    />
+
+    <!-- Favicon inline sutil en SVG para evitar peticiones rotas -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23faf7f8'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23e8a0b0'/%3E%3C/svg%3E"
+    />
+
+    <!-- Tipografías: Fraunces, Inter y Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- si alguien lee el código fuente, hola y buen día -->
+
+    <!-- A. Menú de navegación sticky y sutil -->
+    <header class="navbar">
+      <div class="contenedor navbar-inner">
+        <a href="#inicio" class="marca">Ilianis Thais</a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-lista">
+            <li><a href="#inicio" class="nav-link activo">Inicio</a></li>
+            <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+            <li><a href="#regalos" class="nav-link">Regalos</a></li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          id="btn-tema"
+          class="btn-tema"
+          aria-label="Cambiar a modo oscuro"
+          aria-pressed="false"
+        >
+          <svg id="icono-luna" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="icono-sol" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- B. Hero / Banner -->
+      <section id="inicio" class="hero">
+        <div class="contenedor hero-inner">
+          <h1 class="hero-titulo">hecho a mano</h1>
+          <p class="hero-subtitulo">regalos para quien quieras</p>
+
+          <!-- Buscador + selector único + Sorpréndeme en una sola línea -->
+          <form class="barra-herramientas" role="search" onsubmit="return false;">
+            <label for="buscador" class="sr-only">Buscar regalos</label>
+            <input
+              id="buscador"
+              type="search"
+              class="input-buscar"
+              placeholder="buscar un regalo..."
+              autocomplete="off"
+            />
+
+            <label for="filtro-tipo" class="sr-only">Filtrar por categoría</label>
+            <select id="filtro-tipo" class="select-categoria">
+              <option value="todos">Todos</option>
+              <option value="virtual">Virtuales</option>
+              <option value="imprimible">Imprimibles</option>
+              <option value="codigo">Código</option>
+            </select>
+
+            <button type="button" id="btn-sorpresa" class="btn-sorpresa">Sorpréndeme</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- C. Sobre mí -->
+      <section id="sobre-mi" class="seccion">
+        <div class="contenedor">
+          <article class="tarjeta-sobre-mi">
+            <p class="badge-musica">hice esta sección escuchando a Julieta Venegas</p>
+            <h2 class="seccion-titulo">mi historia real (con mis torpezas también)</h2>
+
+            <div class="autor-fila">
+              <div class="avatar-circulo" aria-hidden="true">🌷</div>
+              <div class="autor-datos">
+                <span class="autor-nombre">Ilianis Thais</span>
+                <span class="nota-manuscrita">esto lo cambié a última hora jeje</span>
+              </div>
+            </div>
+
+            <div class="historia-texto">
+              <p>
+                Cuando empecé a hacer regalos no sabía doblar ni un sobre derecho. En serio, hacía
+                <del class="tachado">regalos horribles</del> regalos que no salían como yo me lo
+                imaginaba en la cabeza: pegamento en los dedos, márgenes chuecos y páginas web que
+                se rompían justo cinco minutos antes de enviarlas.
+              </p>
+              <p>
+                Con el tiempo aprendí que no hace falta ser perfecta. Mezclo lo que hago con las
+                manos y lo que hago con código, y dejo todo aquí abajo para que tú también puedas
+                regalarle algo especial a quien tú quieras, sin complicarte.
+              </p>
+            </div>
+
+            <p class="firma">— Ilianis</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- D. Mis regalos para descargar -->
+      <section id="regalos" class="seccion seccion-regalos">
+        <div class="contenedor">
+          <header class="regalos-encabezado">
+            <h2 class="seccion-titulo">regalos para descargar</h2>
+            <p class="regalos-bajada">son gratis. personalízalos y dálos a quien tú quieras.</p>
+          </header>
+
+          <div id="grid-regalos" class="grid-regalos" data-testid="grid-regalos">
+            <p class="estado-mensaje">cargando cuaderno...</p>
+          </div>
+
+          <div id="estado-vacio" class="estado-vacio" hidden>
+            <p>No encontré ningún regalo con esa búsqueda.</p>
+            <button type="button" id="btn-reset-filtros" class="btn-texto-reset">ver todos</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- E. Pie de página -->
+    <footer class="footer">
+      <div class="contenedor footer-inner">
+        <p class="footer-firma">hecho con calma, café y código. — Ilianis</p>
+        <p class="footer-contacto">
+          ¿Quieres pedirme un regalo o tienes dudas? escríbeme a
+          <a href="mailto:ilianisp011@gmail.com">ilianisp011@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Modal elegante para archivos aún no subidos o sorpresa -->
+    <div
+      id="modal-overlay"
+      class="modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-titulo"
+      aria-hidden="true"
+    >
+      <div class="modal-caja">
+        <p id="modal-kicker" class="modal-kicker" hidden></p>
+        <h3 id="modal-titulo" class="modal-titulo">Aviso</h3>
+        <p id="modal-mensaje" class="modal-mensaje"></p>
+        <div class="modal-acciones">
+          <a id="modal-accion-primaria" href="#" class="enlace-descarga" hidden>descargar →</a>
+          <a id="modal-correo" href="mailto:ilianisp011@gmail.com" class="enlace-sutil" hidden>
+            escribir a ilianisp011@gmail.com
+          </a>
+          <button type="button" id="btn-cerrar-modal" class="btn-cerrar-modal">cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
